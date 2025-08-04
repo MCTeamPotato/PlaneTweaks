@@ -1,0 +1,13 @@
+modLoader = "javafml"
+loaderVersion = "[36,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "planetweaks"
+version = "${version}"
+displayName = "PlaneTweaks"
+authors = "Kall"
+description = '''
+'''
+#logoFile = ""
