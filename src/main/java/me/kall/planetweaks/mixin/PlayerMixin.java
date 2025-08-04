@@ -22,7 +22,7 @@ public abstract class PlayerMixin extends LivingEntity {
         if (cir.getReturnValue()) {
             Entity vehicle = this.getVehicle();
             if (vehicle == null) return;
-            if (((IEntityType)vehicle.getType()).planeTweaks$listed() && this.level.getBlockState(vehicle.getOnPos()).isAir()) {
+            if (((IEntityType)vehicle.getType()).planeTweaks$listed() && this.level.isEmptyBlock(vehicle.blockPosition().below())) {
                 cir.setReturnValue(false);
             }
         }
